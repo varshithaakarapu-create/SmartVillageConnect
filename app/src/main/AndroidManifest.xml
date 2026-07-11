@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartVillageConnect">
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".RegisterActivity"
+            android:label="Register"
+            android:parentActivityName=".LoginActivity" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".GrievanceActivity"
+            android:label="Report a Problem"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".NoticeBoardActivity"
+            android:label="Notice Board"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".SimpleInfoActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ChatActivity"
+            android:label="Village AI Assistant"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".HealthcareActivity"
+            android:label="Healthcare"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".EMandiActivity"
+            android:label="E-Mandi"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".AgricultureActivity"
+            android:label="Smart Agriculture"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".WaterScheduleActivity"
+            android:label="Water Supply"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".BusTimingsActivity"
+            android:label="Bus Timings"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".GovernmentSchemesActivity"
+            android:label="Government Schemes"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".EligibilityActivity"
+            android:label="Scheme Eligibility"
+            android:parentActivityName=".GovernmentSchemesActivity" />
+
+        <activity
+            android:name=".VillageInfoActivity"
+            android:label="Village Info"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ProfileActivity"
+            android:label="My Profile"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".AgricultureAdvisorActivity"
+            android:label="Crop Advisor"
+            android:parentActivityName=".AgricultureActivity" />
+
+        <activity
+            android:name=".ComplaintActivity"
+            android:label="Complaints"
+            android:parentActivityName=".MainActivity" />
+    </application>
+
+</manifest>
